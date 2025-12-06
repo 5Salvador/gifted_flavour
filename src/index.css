@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Send+Flowers&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-mobile: 480px;
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1024px;
+  --color-primary: #D2AC47;
+  --color-secondary: #ec4899;
+  --color-accent: #F9F295;
+  --color-gold: #F9F295;
+  --color-gift: #a5d5ce;
+  --font-roboto: "Roboto", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-opensans: "Open Sans", sans-serif;
+  --font-sendflowers: "Send Flowers", cursive;
+  --font-themunday: "Themunday", cursive;
+  --font-virmature: "Virmature", serif;
+
+}
+@font-face {
+  font-family: 'Themunday';
+  src: url('./assets/fonts/Themundayfreeversion-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Virmature';
+  src: url('./assets/fonts/Virnature-Regular.ttf') format('truetype');
+  font-weight: light;
+  font-style: normal;
+}
